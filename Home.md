@@ -1,2 +1,1 @@
-<iframe src="http://blackhillsystems.com/?q=node/7"></iframe>
-
+The MOUSE Wiki is located at:  http://blackhillsystems.com/?q=node/7
